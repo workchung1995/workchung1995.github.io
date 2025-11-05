@@ -36,6 +36,10 @@
         
     
     
+        Title:
+        
+    
+    
         Submit
         Print
     
@@ -58,12 +62,12 @@
 
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Arrange Seat">
-  <meta name="twitter:description" content="Please upload the student list downloaded from NTU Cool directly.Choose your classroomChoose a methodMethod1SubmitPrint">
+  <meta name="twitter:description" content="Please upload the student list downloaded from NTU Cool directly.Choose your classroomChoose a methodMethod1Title:SubmitPrint">
 
 <meta property="og:url" content="https://example.com/tools/arrangeseat/">
   <meta property="og:site_name" content="MC Chung">
   <meta property="og:title" content="Arrange Seat">
-  <meta property="og:description" content="Please upload the student list downloaded from NTU Cool directly.Choose your classroomChoose a methodMethod1SubmitPrint">
+  <meta property="og:description" content="Please upload the student list downloaded from NTU Cool directly.Choose your classroomChoose a methodMethod1Title:SubmitPrint">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
     <meta property="article:section" content="tools">
@@ -226,6 +230,10 @@
         </select>
     </div>
     <div style="margin-top: 20px;">
+        <label for="seatTitle">Title:</label>
+        <input type="text" id="seatTitle" placeholder="(option)" />
+    </div>
+    <div style="margin-top: 20px;">
         <button type="submit">Submit</button>
         <button type="button" id="printBtn" style="display: none;" onclick="printTable()">Print</button>
     </div>
@@ -262,7 +270,7 @@
             jsonData = XLSX.utils.sheet_to_json(sheet, { header: 1 })
             var studentNames = []
             for (var i = 1; i < jsonData.length; i++) {
-                studentNames.push(jsonData[i][4].split(" ")[0])
+                studentNames.push(jsonData[i][4].split(" (")[0])
             }
             dataProcess(studentNames)
         }
