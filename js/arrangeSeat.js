@@ -190,7 +190,7 @@ function printTable() {
     a.document.write('<style>.index {border: 1px solid white;background-color: white;}</style > ');
     a.document.write('</head>');
     a.document.write('<body>');
-    a.document.write('<div style="display:flex; justify-content:space-between; width:100%;"><div style="text-align:left;">' + document.getElementById('seatTitle').value + '</div><div style="text-align:right;">教室: ' + document.getElementById('classroom').value + '</div></div><br>');
+    a.document.write('<div style="text-align:right; padding-right: 30px;">教室: ' + document.getElementById('classroom').value + '</div><br>');
     a.document.write('<div style="text-align:center;"><h1>黑板</h1> </div><br>');
     // a.document.write('<div style="text-align:center;padding-top:30px;"><h1>黑板</h1> </div><br>');
     a.document.write(divContents);
