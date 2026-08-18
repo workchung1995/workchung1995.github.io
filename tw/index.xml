@@ -1,40 +1,1249 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>MC Chung</title>
-    <link>http://localhost:1313/tw/</link>
-    <description>Recent content on MC Chung</description>
-    <generator>Hugo</generator>
-    <language>tw</language>
-    <lastBuildDate>Fri, 16 Feb 2024 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tw/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>計量經濟學</title>
-      <link>http://localhost:1313/tw/posts/econometrics/</link>
-      <pubDate>Fri, 16 Feb 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tw/posts/econometrics/</guid>
-      <description>&lt;h1 id=&#34;課程資源&#34;&gt;&#xA;  課程資源&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#%e8%aa%b2%e7%a8%8b%e8%b3%87%e6%ba%90&#34;&gt;&#xA;    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h1&gt;&#xA;&lt;h3 id=&#34;econ2023&#34;&gt;&#xA;  ECON2023&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#econ2023&#34;&gt;&#xA;    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;(第五週) &lt;a href=&#34;https://drive.google.com/file/d/1B_W0SuF7xZzlYiOOt0B8nUVUiSTze-XF/view?usp=sharing&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;統計表&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;(第四週) &lt;a href=&#34;https://drive.google.com/file/d/1I3wh1jisgBZonZ0yeao3SBIeYQ7csHhk/view?usp=drive_link&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;補充 2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;(第四週) &lt;a href=&#34;https://drive.google.com/file/d/1I3V4ZEj1ZRn4QKyzGr76MYMVqCHc5AJM/view?usp=drive_link&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;補充 1&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>安排座位</title>
-      <link>http://localhost:1313/tw/tools/arrangeseat/</link>
-      <pubDate>Sun, 11 Feb 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tw/tools/arrangeseat/</guid>
-      <description>&lt;ul&gt;&#xD;&#xA;    &lt;li&gt;&#xD;&#xA;        請直接上傳由 NTU COOL 上下載的學生名單&#xD;&#xA;    &lt;/li&gt;&#xD;&#xA;&lt;/ul&gt;&lt;br&gt;&#xD;&#xA;&#xD;&#xA;&lt;form id=&#34;info&#34;&gt;&#xD;&#xA;    &lt;div&gt;&#xD;&#xA;        &lt;input type=&#34;file&#34; id=&#34;studentList&#34; accept=&#34;.xlsx, .csv&#34; required /&gt;&#xD;&#xA;    &lt;/div&gt;&#xD;&#xA;    &lt;div style=&#34;margin-top: 20px;&#34;&gt;&#xD;&#xA;        &lt;select name=&#34;classroom&#34; id=&#34;classroom&#34; required&gt;&#xD;&#xA;            &lt;option value=&#34;&#34; disabled selected=&#34;selected&#34;&gt;請選擇一間教室&lt;/option&gt;&#xD;&#xA;        &lt;/select&gt;&#xD;&#xA;    &lt;/div&gt;&#xD;&#xA;    &lt;div style=&#34;margin-top: 20px;&#34;&gt;&#xD;&#xA;        &lt;select name=&#34;method&#34; id=&#34;method&#34; required&gt;&#xD;&#xA;            &lt;option value=&#34;&#34; disabled selected=&#34;selected&#34;&gt;請選擇一種排法&lt;/option&gt;&#xD;&#xA;            &lt;option value=&#34;method1&#34;&gt;方法一&lt;/option&gt;&#xD;&#xA;            &lt;!-- &lt;option value=&#34;method2&#34;&gt;方法二&lt;/option&gt; --&gt;&#xD;&#xA;        &lt;/select&gt;&#xD;&#xA;    &lt;/div&gt;&#xD;&#xA;    &lt;div style=&#34;margin-top: 20px;&#34;&gt;&#xD;&#xA;        &lt;button type=&#34;submit&#34;&gt;送出&lt;/button&gt;&#xD;&#xA;        &lt;button type=&#34;button&#34; id=&#34;printBtn&#34; style=&#34;display: none;&#34; onclick=&#34;printTable()&#34;&gt;列印&lt;/button&gt;&#xD;&#xA;    &lt;/div&gt;&#xD;&#xA;&#xD;&#xA;    &lt;div id=&#34;printElement&#34; style=&#34;display: none;&#34;&gt;&#xD;&#xA;        &lt;div class=&#34;seat&#34;&gt;&#xD;&#xA;            &lt;table id=&#34;table1&#34;&gt;&#xD;&#xA;            &lt;/table&gt;&#xD;&#xA;        &lt;/div&gt;&#xD;&#xA;    &lt;/div&gt;&#xD;&#xA;&lt;/form&gt;&#xD;&#xA;&lt;script src=&#34;http://localhost:1313/js/arrangeSeat.js&#34;&gt;&lt;/script&gt;&#xD;&#xA;&lt;script src=&#34;https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.17.3/xlsx.full.min.js&#34;&gt;&lt;/script&gt;&#xD;&#xA;&lt;script src=&#34;https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js&#34;&gt;&lt;/script&gt;&#xD;&#xA;&lt;script src=&#34;https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.fonts.js&#34;&gt;&lt;/script&gt;&#xD;&#xA;&lt;script src=&#34;https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.1/jspdf.plugin.autotable.min.js&#34;&gt;&lt;/script&gt;&#xD;&#xA;&lt;script&gt;&#xD;&#xA;    document.getElementById(&#39;info&#39;).addEventListener(&#39;submit&#39;, function (event) {&#xD;&#xA;        event.preventDefault()&#xD;&#xA;        submit()&#xD;&#xA;    });&#xD;&#xA;    addOptions();&#xD;&#xA;    var numberOfStudents = 0;&#xD;&#xA;&#xD;&#xA;    function submit() {&#xD;&#xA;        var studentList = document.getElementById(&#39;studentList&#39;).files[0]&#xD;&#xA;        var reader = new FileReader()&#xD;&#xA;&#xD;&#xA;        reader.onload = function (file) {&#xD;&#xA;            var data = new Uint8Array(file.target.result)&#xD;&#xA;            var workbook = XLSX.read(data, { type: &#39;array&#39; })&#xD;&#xA;            var sheet_name = workbook.SheetNames[0]&#xD;&#xA;            var sheet = workbook.Sheets[sheet_name]&#xD;&#xA;            jsonData = XLSX.utils.sheet_to_json(sheet, { header: 1 })&#xD;&#xA;            var studentNames = []&#xD;&#xA;            for (var i = 1; i &lt; jsonData.length; i++) {&#xD;&#xA;                studentNames.push(jsonData[i][4].split(&#34; &#34;)[0])&#xD;&#xA;            }&#xD;&#xA;            dataProcess(studentNames)&#xD;&#xA;        }&#xD;&#xA;&#xD;&#xA;        reader.readAsArrayBuffer(studentList);&#xD;&#xA;    }&#xD;&#xA;&#xD;&#xA;    function dataProcess(studentNames) {&#xD;&#xA;        numberOfStudents = studentNames.length&#xD;&#xA;        var sampleNames = sample(studentNames, studentNames.length)&#xD;&#xA;        var classroom = getClassroom();&#xD;&#xA;&#xD;&#xA;        var result;&#xD;&#xA;        var method = document.getElementById(&#39;method&#39;).value;&#xD;&#xA;        switch (method) {&#xD;&#xA;            case &#39;method1&#39;:&#xD;&#xA;                result = method1(sampleNames, classroom)&#xD;&#xA;                break;&#xD;&#xA;            case &#39;method2&#39;:&#xD;&#xA;                result = method1(sampleNames, classroom)&#xD;&#xA;                break;&#xD;&#xA;            default:&#xD;&#xA;                break;&#xD;&#xA;        }&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;        console.log(result)&#xD;&#xA;&#xD;&#xA;        createTable(result)&#xD;&#xA;&#xD;&#xA;        var printBtn = document.getElementById(&#39;printBtn&#39;);&#xD;&#xA;        printBtn.style.display = &#39;&#39;;&#xD;&#xA;    }&#xD;&#xA;&#xD;&#xA;    function createTable(tableData) {&#xD;&#xA;        var table = document.getElementById(&#39;table1&#39;);&#xD;&#xA;        var tableBody = document.createElement(&#39;tbody&#39;);&#xD;&#xA;&#xD;&#xA;        tableData.forEach(function (rowData, rIndex) {&#xD;&#xA;            var row = document.createElement(&#39;tr&#39;);&#xD;&#xA;&#xD;&#xA;            rowData.forEach(function (cellData, cIndex) {&#xD;&#xA;                var cell = document.createElement(&#39;td&#39;);&#xD;&#xA;                if (cellData === &#34;AA&#34;)&#xD;&#xA;                    cell.classList.add(&#39;aisle&#39;);&#xD;&#xA;                if (rIndex == 0 || cIndex == 0)&#xD;&#xA;                    cell.classList.add(&#39;index&#39;);&#xD;&#xA;                cell.appendChild(document.createTextNode(cellData));&#xD;&#xA;                row.appendChild(cell);&#xD;&#xA;            });&#xD;&#xA;&#xD;&#xA;            tableBody.appendChild(row);&#xD;&#xA;        });&#xD;&#xA;&#xD;&#xA;        table.replaceChildren(tableBody);&#xD;&#xA;    }&#xD;&#xA;&#xD;&#xA;    &#xD;&#xA;&#xD;&#xA;&lt;/script&gt;</description>
-    </item>
-    <item>
-      <title>關於我</title>
-      <link>http://localhost:1313/tw/about/</link>
-      <pubDate>Thu, 28 Feb 2019 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tw/about/</guid>
-      <description>&lt;p&gt;碩士畢業於台大經研所, 主要研究實證總體經濟學, 興趣是羽球, 偶爾寫程式做小工具以自娛, 很高興認識你！&lt;/p&gt;&#xA;&lt;h1 id=&#34;簡歷&#34;&gt;&#xA;  簡歷&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#%e7%b0%a1%e6%ad%b7&#34;&gt;&#xA;    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h1&gt;&#xA;&lt;h2 id=&#34;工作經歷&#34;&gt;&#xA;  工作經歷&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#%e5%b7%a5%e4%bd%9c%e7%b6%93%e6%ad%b7&#34;&gt;&#xA;    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;教學助理&lt;br&gt;&#xA;我曾在台大經濟系擔任多門計量與總體經濟學相關課程的教學助理, 工作內容包含上台講授實習課, 處理作業, 期考以及其他課程相關事宜, 想知道任何更進一步的消息, 歡迎隨時與我聯繫。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;研究助理&lt;br&gt;&#xA;我曾擔任多位老師的研究助理, 工作內容包含程式撰寫, 資料蒐集以及其他行政事務。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;家教 (科目見底下連結)&lt;br&gt;&#xA;我利用部分時間接家教工作, 教過的學生從高中到博士班都有, 處理過的問題五花八門, 如果有任何需求, 歡迎隨時與我聯繫。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://localhost:1313/workList/workListCh.pdf&#34; &gt;(看更多)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;學歷&#34;&gt;&#xA;  學歷&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#%e5%ad%b8%e6%ad%b7&#34;&gt;&#xA;    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;國立台灣大學 經濟學系研究所&lt;br&gt;&#xA;論文題目: 油價泡沫預測&lt;br&gt;&#xA;指導教授: 陳旭昇 博士&lt;/li&gt;&#xA;&lt;li&gt;國立中山大學 應用數學系 [金融工程學程]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;技能&#34;&gt;&#xA;  技能&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#%e6%8a%80%e8%83%bd&#34;&gt;&#xA;    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;學科: 統計學, 計量經濟學, 總體經濟學&lt;/li&gt;&#xA;&lt;li&gt;程式: R, Python, Stata, EViews, LaTeX&lt;/li&gt;&#xA;&lt;li&gt;其他: 羽球&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>聯絡我</title>
-      <link>http://localhost:1313/tw/contact/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tw/contact/</guid>
-      <description>&lt;p&gt;Mail: &lt;a href=&#34;mailto:workchung1995@gmail.com&#34; &gt;workchung1995@gmail.com&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Min-Chi Chung</title><link>https://example.com/tw/</link><description>Recent content on Min-Chi Chung</description><generator>Hugo</generator><language>tw</language><lastBuildDate>Mon, 17 Aug 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://example.com/tw/index.xml" rel="self" type="application/rss+xml"/><item><title>炸雞怎麼點？</title><link>https://example.com/tw/tools/friedchickenchoice/</link><pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate><guid>https://example.com/tw/tools/friedchickenchoice/</guid><description>&lt;style>
+ .cc-page {
+ display: none;
+ }
+
+ .cc-page.cc-active {
+ display: block;
+ }
+
+ .cc-grid-wrapper {
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ margin-top: 75px;
+ }
+
+ .cc-item {
+ text-align: center;
+ }
+
+ .cc-item-name {
+ font-weight: bold;
+ margin-bottom: 30px;
+ }
+
+ .cc-item-info {
+ line-height: 1.9;
+ margin-bottom: 30px;
+ }
+
+ .cc-input-row {
+ text-align: center;
+ }
+
+ .cc-input-row input {
+ width: 50px;
+ text-align: left;
+ }
+
+ .cc-result {
+ text-align: center;
+ margin-top: 75px;
+ }
+
+ .cc-bottom-nav {
+ display: grid;
+ grid-template-columns: 1fr 1fr 1fr;
+ align-items: center;
+ margin-top: 60px;
+ }
+
+ .cc-bottom-nav .cc-left {
+ text-align: left;
+ }
+
+ .cc-bottom-nav .cc-center {
+ text-align: center;
+ }
+
+ .cc-bottom-nav .cc-right {
+ text-align: right;
+ }
+
+ .cc-bottom-nav button {
+ min-width: 78px;
+ }
+
+ .cc-hidden {
+ display: none;
+ }
+
+ @media (max-width: 700px) {
+ .cc-grid-wrapper {
+ grid-template-columns: 1fr 1fr;
+ }
+ }
+&lt;/style>
+
+
+&lt;!-- Page 1 -->
+&lt;div id="ccPage1" class="cc-page cc-active">
+
+ &lt;div>
+ 為了獎勵小明這次數學小考考得很好，媽媽決定帶他到附近的炸雞店吃晚餐。
+ 媽媽的預算是 &lt;b>600 元&lt;/b>，在這個金額內小明可以隨便點自己喜歡的東西。
+ &lt;/div>
+
+ &lt;div style="text-align: center; margin-top: 75px;">
+ &lt;button type="button" onclick="ccShowPage(2)">進到店裡&lt;/button>
+ &lt;/div>
+
+&lt;/div>
+
+
+&lt;!-- Page 2 -->
+&lt;div id="ccPage2" class="cc-page">
+
+ &lt;div>
+ 店裡只賣魷魚和鹹酥雞，魷魚的價格是 100 元，鹹酥雞 75 元。
+ 每吃一份魷魚會讓小明的心情上升 2，鹹酥雞上升 1，
+ 請問小明該如何選擇？（註：預算 600 元）
+ &lt;/div>
+
+ &lt;div class="cc-grid-wrapper">
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">魷魚&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 100 元 / 份&lt;br>
+ 心情 +2 / 份
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP2Squid"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">鹹酥雞&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 75 元 / 份&lt;br>
+ 心情 +1 / 份
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP2Chicken"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+ &lt;/div>
+
+ &lt;div class="cc-bottom-nav">
+ &lt;div class="cc-left">
+ &lt;button type="button" onclick="ccShowPage(1)">上一頁&lt;/button>
+ &lt;/div>
+
+ &lt;div class="cc-center">
+ &lt;button type="button" id="ccP2MainButton" onclick="ccCheckPage2()">送出&lt;/button>
+ &lt;/div>
+
+ &lt;div class="cc-right">
+ &lt;button
+ type="button"
+ id="ccP2NextButton"
+ class="cc-hidden"
+ onclick="ccShowPage(3)">下一頁&lt;/button>
+ &lt;/div>
+ &lt;/div>
+
+ &lt;div id="ccP2Result" class="cc-result">&lt;/div>
+
+&lt;/div>
+
+
+
+&lt;!-- Page 3 -->
+&lt;div id="ccPage3" class="cc-page">
+
+ &lt;div>
+ 到櫃檯點餐時，老闆說最近物價上漲，魷魚的價格上升到 200 元，
+ 鹹酥雞的價格仍然是 75 元。
+ 每吃一份魷魚仍然會讓小明的心情上升 2，鹹酥雞上升 1，
+ 請問小明現在該如何選擇？（註：預算 600 元）
+ &lt;/div>
+
+ &lt;div class="cc-grid-wrapper">
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">魷魚&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 200 元 / 份&lt;br>
+ 心情 +2 / 份
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP3Squid"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">鹹酥雞&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 75 元 / 份&lt;br>
+ 心情 +1 / 份
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP3Chicken"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+ &lt;/div>
+
+ &lt;div class="cc-bottom-nav">
+ &lt;div class="cc-left">
+ &lt;button type="button" onclick="ccShowPage(2)">上一頁&lt;/button>
+ &lt;/div>
+
+ &lt;div class="cc-center">
+ &lt;button type="button" id="ccP3MainButton" onclick="ccCheckPage3()">送出&lt;/button>
+ &lt;/div>
+
+ &lt;div class="cc-right">
+ &lt;button
+ type="button"
+ id="ccP3NextButton"
+ class="cc-hidden"
+ onclick="ccShowPage(4)">下一頁&lt;/button>
+ &lt;/div>
+ &lt;/div>
+
+ &lt;div id="ccP3Result" class="cc-result">&lt;/div>
+
+&lt;/div>
+
+
+&lt;!-- Page 4 -->
+&lt;div id="ccPage4" class="cc-page">
+
+ &lt;div>
+ 鹹酥雞不小心被員工打翻，店裡沒有鹹酥雞了。
+ 老闆願意將魷魚的價格降回 100 元，同時媽媽同意小明可以到隔壁便利商店購買可樂，
+ 可樂的售價是 50 元。小明想了想後覺得，單吃魷魚好像沒什麼意思，
+ 一份魷魚就是要配兩瓶可樂，這時候小明該如何選擇？（註：預算 600 元）
+ &lt;/div>
+
+ &lt;div class="cc-grid-wrapper">
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">魷魚&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 100 元 / 份&lt;br>
+ 1 份魷魚
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP4Squid"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">可樂&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 50 元 / 瓶&lt;br>
+ 2 瓶可樂
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP4Cola"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+ &lt;/div>
+
+ &lt;div class="cc-bottom-nav">
+ &lt;div class="cc-left">
+ &lt;button type="button" onclick="ccShowPage(3)">上一頁&lt;/button>
+ &lt;/div>
+
+ &lt;div class="cc-center">
+ &lt;button type="button" id="ccP4MainButton" onclick="ccCheckPage4()">送出&lt;/button>
+ &lt;/div>
+
+ &lt;div class="cc-right">
+ &lt;button
+ type="button"
+ id="ccP4NextButton"
+ class="cc-hidden"
+ onclick="ccShowPage(5)">下一頁&lt;/button>
+ &lt;/div>
+ &lt;/div>
+
+ &lt;div id="ccP4Result" class="cc-result">&lt;/div>
+
+&lt;/div>
+
+
+&lt;!-- Page 5 -->
+&lt;div id="ccPage5" class="cc-page">
+
+ &lt;div>
+ 小明正準備去買可樂時，便利商店店員告訴他最近物價上漲，
+ 可樂的價格從 50 元上升到 100 元。
+ 魷魚的價格仍然是 100 元，而且小明仍然覺得一份魷魚就是要配兩瓶可樂，
+ 請問小明現在該如何選擇？（註：預算 600 元）
+ &lt;/div>
+
+ &lt;div class="cc-grid-wrapper">
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">魷魚&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 100 元 / 份&lt;br>
+ 1 份魷魚
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP5Squid"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">可樂&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 100 元 / 瓶&lt;br>
+ 2 瓶可樂
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP5Cola"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+ &lt;/div>
+
+ &lt;div class="cc-bottom-nav">
+ &lt;div class="cc-left">
+ &lt;button type="button" onclick="ccShowPage(4)">上一頁&lt;/button>
+ &lt;/div>
+
+ &lt;div class="cc-center">
+ &lt;button type="button" id="ccP5MainButton" onclick="ccCheckPage5()">送出&lt;/button>
+ &lt;/div>
+
+ &lt;div class="cc-right">
+ &lt;button
+ type="button"
+ id="ccP5NextButton"
+ class="cc-hidden"
+ onclick="ccShowPage(6)">下一頁&lt;/button>
+ &lt;/div>
+ &lt;/div>
+
+ &lt;div id="ccP5Result" class="cc-result">&lt;/div>
+
+&lt;/div>
+
+
+&lt;!-- Page 6 : Cobb-Douglas -->
+&lt;div id="ccPage6" class="cc-page">
+
+ &lt;div>
+ 小明覺得自己好像不是這麼極端的人，即使只吃一份魷魚，喝第三瓶可樂時心情依然會變好。
+ 他想起之前在經濟學課本上看過一種描述心情的方式，稱為效用函數。
+ 他試著將自己的效用寫成以下形式：
+ &lt;br>&lt;br>
+ &lt;div style="text-align: center;">
+ U = 魷魚 × 可樂
+ &lt;/div>
+ &lt;br>
+ 魷魚一份 100 元，可樂一瓶 50 元，媽媽的預算仍然是 600 元。
+ 請問小明現在該如何選擇？
+ &lt;/div>
+
+ &lt;div class="cc-grid-wrapper">
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">魷魚&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 100 元 / 份
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP6Squid"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">可樂&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 50 元 / 瓶
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP6Cola"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+ &lt;/div>
+
+ &lt;div class="cc-bottom-nav">
+ &lt;div class="cc-left">
+ &lt;button type="button" onclick="ccShowPage(5)">上一頁&lt;/button>
+ &lt;/div>
+
+ &lt;div class="cc-center">
+ &lt;button type="button" id="ccP6MainButton" onclick="ccCheckPage6()">送出&lt;/button>
+ &lt;/div>
+
+ &lt;div class="cc-right">
+ &lt;button
+ type="button"
+ id="ccP6NextButton"
+ class="cc-hidden"
+ onclick="ccShowPage(7)">下一頁&lt;/button>
+ &lt;/div>
+ &lt;/div>
+
+ &lt;div id="ccP6Result" class="cc-result">&lt;/div>
+
+&lt;/div>
+
+
+&lt;!-- Page 7 : Cobb-Douglas + price increase -->
+&lt;div id="ccPage7" class="cc-page">
+
+ &lt;div>
+ 小明正準備結帳時，便利商店宣布可樂漲價，
+ 每瓶可樂從 50 元上升到 100 元。
+ 魷魚仍然是一份 100 元，小明的偏好也沒有改變：
+ &lt;br>&lt;br>
+ &lt;div style="text-align: center;">
+ U = 魷魚 × 可樂
+ &lt;/div>
+ &lt;br>
+ 媽媽的預算仍然是 600 元。
+ 請問小明現在該如何選擇？
+ &lt;/div>
+
+ &lt;div class="cc-grid-wrapper">
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">魷魚&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 100 元 / 份
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP7Squid"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+
+ &lt;div class="cc-item">
+ &lt;div class="cc-item-name">可樂&lt;/div>
+
+ &lt;div class="cc-item-info">
+ 100 元 / 瓶
+ &lt;/div>
+
+ &lt;div class="cc-input-row">
+ 數量：
+ &lt;input
+ type="text"
+ id="ccP7Cola"
+ value="0"
+ inputmode="numeric"
+ pattern="[0-9]*"
+ autocomplete="off"
+ oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+ &lt;/div>
+ &lt;/div>
+
+ &lt;/div>
+
+ &lt;div class="cc-bottom-nav">
+ &lt;div class="cc-left">
+ &lt;button type="button" onclick="ccShowPage(6)">上一頁&lt;/button>
+ &lt;/div>
+
+ &lt;div class="cc-center">
+ &lt;button type="button" id="ccP7MainButton" onclick="ccCheckPage7()">送出&lt;/button>
+ &lt;/div>
+ &lt;/div>
+
+ &lt;div id="ccP7Result" class="cc-result">&lt;/div>
+
+&lt;/div>
+
+&lt;script>
+ function ccShowPage(pageNumber) {
+ document.querySelectorAll('.cc-page').forEach(function(page) {
+ page.classList.remove('cc-active');
+ });
+
+ document
+ .getElementById('ccPage' + pageNumber)
+ .classList
+ .add('cc-active');
+
+ window.scrollTo(0, 0);
+ }
+
+
+ function ccGetNumber(id) {
+ var value = document.getElementById(id).value.trim();
+
+ if (value === '') {
+ return null;
+ }
+
+ return parseInt(value, 10);
+ }
+
+
+ function ccCheckPage2() {
+ var squid = ccGetNumber('ccP2Squid');
+ var chicken = ccGetNumber('ccP2Chicken');
+
+ if (squid === null || chicken === null) {
+ document.getElementById('ccP2Result').innerHTML =
+ '請輸入魷魚和鹹酥雞的數量。';
+ return;
+ }
+
+ var spending = 100 * squid + 75 * chicken;
+ var mood = 2 * squid + chicken;
+
+ if (spending > 600) {
+ document.getElementById('ccP2Result').innerHTML =
+ '目前支出：' + spending + ' 元，超出預算，再想想看。';
+ return;
+ }
+
+ if (squid === 6 &amp;&amp; chicken === 0) {
+ document.getElementById('ccP2Result').innerHTML =
+ '答對了！';
+
+ var mainButton = document.getElementById('ccP2MainButton');
+ mainButton.innerHTML = '數學過程';
+ mainButton.onclick = ccShowPage2Math;
+
+ document
+ .getElementById('ccP2NextButton')
+ .classList
+ .remove('cc-hidden');
+
+ return;
+ }
+
+ document.getElementById('ccP2Result').innerHTML =
+ '目前支出：' + spending +
+ ' 元，心情：' + mood +
+ '，還有上升空間，再想想看。';
+ }
+
+ function ccShowPage2Math() {
+ document.getElementById('ccP2Result').innerHTML =
+ '&lt;div style="text-align: left;">' +
+ '數學上：' +
+ '&lt;/div>&lt;br>' +
+ '&lt;div style="text-align: center;">' +
+ '魷魚：2 / 100 = 0.02&lt;br>' +
+ '鹹酥雞：1 / 75 = 0.0133' +
+ '&lt;/div>&lt;br>' +
+ '&lt;div style="text-align: left;">' +
+ '因為 0.02 &amp;gt; 0.0133，每花 1 元在魷魚上可以帶來較高的心情，所以小明將 600 元全部用來購買魷魚。' +
+ '&lt;/div>&lt;br>&lt;br>&lt;br>' +
+ '&lt;div style="text-align: left;">' +
+ '圖形上：' +
+ '&lt;/div>&lt;br>' + 
+ '&lt;img src="https://example.com/images/friedChicken_11.png">' +
+ '&lt;img src="https://example.com/images/friedChicken_12.png">' +
+ '&lt;img src="https://example.com/images/friedChicken_13.png">' +
+ '&lt;img src="https://example.com/images/friedChicken_14.png">' ;
+ }
+
+
+ function ccCheckPage3() {
+ var squid = ccGetNumber('ccP3Squid');
+ var chicken = ccGetNumber('ccP3Chicken');
+
+ if (squid === null || chicken === null) {
+ document.getElementById('ccP3Result').innerHTML =
+ '請輸入魷魚和鹹酥雞的數量。';
+ return;
+ }
+
+ var spending = 200 * squid + 75 * chicken;
+ var mood = 2 * squid + chicken;
+
+ if (spending > 600) {
+ document.getElementById('ccP3Result').innerHTML =
+ '目前支出：' + spending + ' 元，超出預算，再想想看。';
+ return;
+ }
+
+ if (squid === 0 &amp;&amp; chicken === 8) {
+ document.getElementById('ccP3Result').innerHTML =
+ '答對了！';
+
+ var mainButton = document.getElementById('ccP3MainButton');
+ mainButton.innerHTML = '數學過程';
+ mainButton.onclick = ccShowPage3Math;
+
+ document
+ .getElementById('ccP3NextButton')
+ .classList
+ .remove('cc-hidden');
+
+ return;
+ }
+
+ document.getElementById('ccP3Result').innerHTML =
+ '目前支出：' + spending +
+ ' 元，心情：' + mood +
+ '，還有上升空間，再想想看。';
+ }
+
+
+ function ccShowPage3Math() {
+ document.getElementById('ccP3Result').innerHTML =
+ '&lt;div style="text-align: left;">' +
+ '數學上：' +
+ '&lt;/div>&lt;br>' +
+ '&lt;div style="text-align: center;">' +
+ '魷魚：2 / 200 = 0.01&lt;br>' +
+ '鹹酥雞：1 / 75 = 0.0133' +
+ '&lt;/div>&lt;br>' +
+ '&lt;div style="text-align: left;">' +
+ '因為 0.01 &amp;lt; 0.0133，每花 1 元在鹹酥雞上可以帶來較高的心情，所以小明將 600 元全部用來購買鹹酥雞。' +
+ '&lt;/div>&lt;br>&lt;br>&lt;br>' +
+ '&lt;div style="text-align: left;">' +
+ '圖形上：' +
+ '&lt;/div>&lt;br>' +
+ '&lt;img src="https://example.com/images/friedChicken_21.png">' +
+ '&lt;img src="https://example.com/images/friedChicken_22.png">' +
+ '&lt;img src="https://example.com/images/friedChicken_23.png">' ;
+ }
+
+
+ function ccCheckPage4() {
+ var squid = ccGetNumber('ccP4Squid');
+ var cola = ccGetNumber('ccP4Cola');
+
+ if (squid === null || cola === null) {
+ document.getElementById('ccP4Result').innerHTML =
+ '請輸入魷魚和可樂的數量。';
+ return;
+ }
+
+ var spending = 100 * squid + 50 * cola;
+ var completeSets = Math.min(squid, Math.floor(cola / 2));
+
+ if (spending > 600) {
+ document.getElementById('ccP4Result').innerHTML =
+ '目前支出：' + spending + ' 元，超出預算，再想想看。';
+ return;
+ }
+
+ if (squid === 3 &amp;&amp; cola === 6) {
+ document.getElementById('ccP4Result').innerHTML =
+ '答對了！';
+
+ var mainButton = document.getElementById('ccP4MainButton');
+ mainButton.innerHTML = '數學過程';
+ mainButton.onclick = ccShowPage4Math;
+
+ document
+ .getElementById('ccP4NextButton')
+ .classList
+ .remove('cc-hidden');
+
+ return;
+ }
+
+ document.getElementById('ccP4Result').innerHTML =
+ '目前支出：' + spending +
+ ' 元，可以組成 ' + completeSets +
+ ' 組魷魚＋可樂，還有上升空間，再想想看。';
+ }
+
+
+ function ccShowPage4Math() {
+ document.getElementById('ccP4Result').innerHTML =
+ '&lt;div style="text-align: left;">' +
+ '數學上：' +
+ '&lt;/div>&lt;br>' +
+ '&lt;div style="text-align: center;">' +
+ '1 份魷魚 + 2 瓶可樂 = 100 + 2 × 50 = 200 元&lt;br>' +
+ '600 / 200 = 3 組' +
+ '&lt;/div>&lt;br>' +
+ '&lt;div style="text-align: left;">' +
+ '因為每 1 份魷魚都必須搭配 2 瓶可樂，多出來的魷魚或可樂都不會增加小明的心情，' +
+ '所以小明應該購買 3 份魷魚與 6 瓶可樂。' +
+ '&lt;/div>&lt;br>&lt;br>&lt;br>' +
+ '&lt;div style="text-align: left;">' +
+ '圖形上：' +
+ '&lt;/div>&lt;br>'+
+ '&lt;img src="https://example.com/images/friedChicken_31.png">' +
+ '&lt;img src="https://example.com/images/friedChicken_32.png">' +
+ '&lt;img src="https://example.com/images/friedChicken_33.png">';
+ }
+
+
+ function ccCheckPage5() {
+ var squid = ccGetNumber('ccP5Squid');
+ var cola = ccGetNumber('ccP5Cola');
+
+ if (squid === null || cola === null) {
+ document.getElementById('ccP5Result').innerHTML =
+ '請輸入魷魚和可樂的數量。';
+ return;
+ }
+
+ var spending = 100 * squid + 100 * cola;
+ var completeSets = Math.min(squid, Math.floor(cola / 2));
+
+ if (spending > 600) {
+ document.getElementById('ccP5Result').innerHTML =
+ '目前支出：' + spending + ' 元，超出預算，再想想看。';
+ return;
+ }
+
+ if (squid === 2 &amp;&amp; cola === 4) {
+ document.getElementById('ccP5Result').innerHTML =
+ '答對了！';
+
+ var mainButton = document.getElementById('ccP5MainButton');
+ mainButton.innerHTML = '數學過程';
+ mainButton.onclick = ccShowPage5Math;
+
+ document
+ .getElementById('ccP5NextButton')
+ .classList
+ .remove('cc-hidden');
+
+ return;
+ }
+
+ document.getElementById('ccP5Result').innerHTML =
+ '目前支出：' + spending +
+ ' 元，可以組成 ' + completeSets +
+ ' 組魷魚＋可樂，再想想看。';
+ }
+
+
+ function ccShowPage5Math() {
+ document.getElementById('ccP5Result').innerHTML =
+ '&lt;div style="text-align: left;">' +
+ '數學上：' +
+ '&lt;/div>&lt;br>' +
+ '&lt;div style="text-align: center;">' +
+ '1 份魷魚 + 2 瓶可樂 = 100 + 2 × 100 = 300 元&lt;br>' +
+ '600 / 300 = 2 組' +
+ '&lt;/div>&lt;br>' +
+ '&lt;div style="text-align: left;">' +
+ '因為每 1 份魷魚都必須搭配 2 瓶可樂，多出來的魷魚或可樂都不會增加小明的心情，所以小明應該購買 2 份魷魚與 4 瓶可樂。' +
+ '&lt;/div>&lt;br>&lt;br>&lt;br>' +
+ '&lt;div style="text-align: left;">' +
+ '圖形上：' +
+ '&lt;/div>&lt;br>'+
+ '&lt;img src="https://example.com/images/friedChicken_41.png">' +
+ '&lt;img src="https://example.com/images/friedChicken_42.png">' ;
+ }
+
+
+ function ccCheckPage6() {
+ var squid = ccGetNumber('ccP6Squid');
+ var cola = ccGetNumber('ccP6Cola');
+
+ if (squid === null || cola === null) {
+ document.getElementById('ccP6Result').innerHTML =
+ '請輸入魷魚和可樂的數量。';
+ return;
+ }
+
+ var spending = 100 * squid + 50 * cola;
+ var utility = squid * cola;
+
+ if (spending > 600) {
+ document.getElementById('ccP6Result').innerHTML =
+ '目前支出：' + spending + ' 元，超出預算，再想想看。';
+ return;
+ }
+
+ if (squid === 3 &amp;&amp; cola === 6) {
+ document.getElementById('ccP6Result').innerHTML =
+ '答對了！';
+
+ var mainButton = document.getElementById('ccP6MainButton');
+ mainButton.innerHTML = '數學過程';
+ mainButton.onclick = ccShowPage6Math;
+
+ document
+ .getElementById('ccP6NextButton')
+ .classList
+ .remove('cc-hidden');
+
+ return;
+ }
+
+ document.getElementById('ccP6Result').innerHTML =
+ '目前支出：' + spending +
+ ' 元，心情為 ' + utility +
+ '，還有上升空間，再想想看。';
+ }
+
+
+ function ccShowPage6Math() {
+ document.getElementById('ccP6Result').innerHTML =
+ '&lt;div style="text-align: left;">' +
+ '數學上：&lt;br>假設小明吃了 x 份魷魚， y 瓶可樂。無異曲線：' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: center;">' +
+ 'U = xy&lt;br>' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '無異曲線切線斜率：' +
+ '&lt;/div>' +
+
+ '&lt;div style="text-align: center;">' +
+ 'MRSxy=MUx / MUy = y / x&lt;br>' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '預算線斜率：' +
+ '&lt;/div>' +
+
+ '&lt;div style="text-align: center;">' +
+ 'Px / Py = 100 / 50 = 2&lt;br>' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '兩者相等：' +
+ '&lt;/div>' +
+
+ '&lt;div style="text-align: center;">' +
+ 'y / x = 2 &amp;nbsp; → &amp;nbsp; y = 2x&lt;br>' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '代回預算限制式：' +
+ '&lt;/div>' +
+
+ '&lt;div style="text-align: center;">' +
+ '100x + 50y = 100x + 50(2x) = 600&lt;br>' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '可得：' +
+ '&lt;/div>' +
+
+ '&lt;div style="text-align: center;">' +
+ 'x = 3，y = 6' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '此時小明主觀 (無異曲線) 願意交換魷魚與可樂的比例，剛好等於市場客觀 (價格) 交換比例。' +
+ '&lt;/div>&lt;br>&lt;br>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '圖形上：' +
+ '&lt;/div>&lt;br>'+
+ '&lt;img src="https://example.com/images/friedChicken_51.png">' +
+ '&lt;img src="https://example.com/images/friedChicken_52.png">' ;
+ }
+
+
+ function ccCheckPage7() {
+ var squid = ccGetNumber('ccP7Squid');
+ var cola = ccGetNumber('ccP7Cola');
+
+ if (squid === null || cola === null) {
+ document.getElementById('ccP7Result').innerHTML =
+ '請輸入魷魚和可樂的數量。';
+ return;
+ }
+
+ var spending = 100 * squid + 100 * cola;
+ var utility = squid * cola;
+
+ if (spending > 600) {
+ document.getElementById('ccP7Result').innerHTML =
+ '目前支出：' + spending + ' 元，超出預算，再想想看。';
+ return;
+ }
+
+ if (squid === 3 &amp;&amp; cola === 3) {
+ document.getElementById('ccP7Result').innerHTML =
+ '答對了！';
+
+ var mainButton = document.getElementById('ccP7MainButton');
+ mainButton.innerHTML = '數學過程';
+ mainButton.onclick = ccShowPage7Math;
+
+ document
+ .getElementById('ccP7NextButton')
+ .classList
+ .remove('cc-hidden');
+
+ return;
+ }
+
+ document.getElementById('ccP7Result').innerHTML =
+ '目前支出：' + spending +
+ ' 元，心情為 ' + utility +
+ '，還有上升空間，再想想看。';
+ }
+
+
+ function ccShowPage7Math() {
+ document.getElementById('ccP7Result').innerHTML =
+ '&lt;div style="text-align: left;">' +
+ '數學上：&lt;br>假設小明吃了 x 份魷魚， y 瓶可樂。無異曲線：' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: center;">' +
+ 'U = xy&lt;br>' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '無異曲線切線斜率：' +
+ '&lt;/div>' +
+
+ '&lt;div style="text-align: center;">' +
+ 'MRSxy=MUx / MUy = y / x&lt;br>' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '預算線斜率：' +
+ '&lt;/div>' +
+
+ '&lt;div style="text-align: center;">' +
+ 'Px / Py = 100 / 100 = 1&lt;br>' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '兩者相等：' +
+ '&lt;/div>' +
+
+ '&lt;div style="text-align: center;">' +
+ 'y / x = 1 &amp;nbsp; → &amp;nbsp; y = x&lt;br>' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '代回預算限制式：' +
+ '&lt;/div>' +
+
+ '&lt;div style="text-align: center;">' +
+ '100x + 100y = 100x + 100x = 600&lt;br>' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '可得：' +
+ '&lt;/div>' +
+
+ '&lt;div style="text-align: center;">' +
+ 'x = 3，y = 3' +
+ '&lt;/div>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '此時小明主觀 (無異曲線) 願意交換魷魚與可樂的比例，剛好等於市場客觀 (價格) 交換比例。' +
+ '&lt;/div>&lt;br>&lt;br>&lt;br>' +
+
+ '&lt;div style="text-align: left;">' +
+ '圖形上：' +
+ '&lt;/div>&lt;br>'+
+ '&lt;img src="https://example.com/images/friedChicken_61.png">' +
+ '&lt;img src="https://example.com/images/friedChicken_62.png">' ;
+ }
+
+&lt;/script></description></item><item><title>計量經濟學</title><link>https://example.com/tw/posts/econometrics/</link><pubDate>Fri, 16 Feb 2024 00:00:00 +0000</pubDate><guid>https://example.com/tw/posts/econometrics/</guid><description>&lt;h1 id="課程資源">
+ 課程資源
+ &lt;a class="heading-link" href="#%e8%aa%b2%e7%a8%8b%e8%b3%87%e6%ba%90">
+ &lt;i class="fa fa-link" aria-hidden="true" title="Link to heading">&lt;/i>
+ &lt;span class="sr-only">Link to heading&lt;/span>
+ &lt;/a>
+&lt;/h1>
+&lt;h3 id="econ2023">
+ ECON2023
+ &lt;a class="heading-link" href="#econ2023">
+ &lt;i class="fa fa-link" aria-hidden="true" title="Link to heading">&lt;/i>
+ &lt;span class="sr-only">Link to heading&lt;/span>
+ &lt;/a>
+&lt;/h3>
+&lt;ul>
+&lt;li>(第五週) &lt;a href="https://drive.google.com/file/d/1B_W0SuF7xZzlYiOOt0B8nUVUiSTze-XF/view?usp=sharing" class="external-link" target="_blank" rel="noopener">統計表&lt;/a>&lt;/li>
+&lt;li>(第四週) &lt;a href="https://drive.google.com/file/d/1I3wh1jisgBZonZ0yeao3SBIeYQ7csHhk/view?usp=drive_link" class="external-link" target="_blank" rel="noopener">補充 2&lt;/a>&lt;/li>
+&lt;li>(第四週) &lt;a href="https://drive.google.com/file/d/1I3V4ZEj1ZRn4QKyzGr76MYMVqCHc5AJM/view?usp=drive_link" class="external-link" target="_blank" rel="noopener">補充 1&lt;/a>&lt;/li>
+&lt;/ul></description></item><item><title>安排座位</title><link>https://example.com/tw/tools/arrangeseat/</link><pubDate>Sun, 11 Feb 2024 00:00:00 +0000</pubDate><guid>https://example.com/tw/tools/arrangeseat/</guid><description>&lt;ul>
+ &lt;li>
+ 請直接上傳由 NTU COOL 上下載的學生名單
+ &lt;/li>
+&lt;/ul>&lt;br>
+
+&lt;form id="info">
+ &lt;div>
+ &lt;input type="file" id="studentList" accept=".xlsx, .csv" required />
+ &lt;/div>
+ &lt;div style="margin-top: 20px;">
+ &lt;select name="classroom" id="classroom" required>
+ &lt;option value="" disabled selected="selected">請選擇一間教室&lt;/option>
+ &lt;/select>
+ &lt;/div>
+ &lt;div style="margin-top: 20px;">
+ &lt;select name="method" id="method" required>
+ &lt;option value="" disabled selected="selected">請選擇一種排法&lt;/option>
+ &lt;option value="method1">方法一&lt;/option>
+ &lt;!-- &lt;option value="method2">方法二&lt;/option> -->
+ &lt;/select>
+ &lt;/div>
+ &lt;div style="margin-top: 20px;">
+ &lt;button type="submit">送出&lt;/button>
+ &lt;button type="button" id="printBtn" style="display: none;" onclick="printTable()">列印&lt;/button>
+ &lt;/div>
+
+ &lt;div id="printElement" style="display: none;">
+ &lt;div class="seat">
+ &lt;table id="table1">
+ &lt;/table>
+ &lt;/div>
+ &lt;/div>
+&lt;/form>
+&lt;script src="https://example.com/js/arrangeSeat.js">&lt;/script>
+&lt;script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.17.3/xlsx.full.min.js">&lt;/script>
+&lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js">&lt;/script>
+&lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.fonts.js">&lt;/script>
+&lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.1/jspdf.plugin.autotable.min.js">&lt;/script>
+&lt;script>
+ document.getElementById('info').addEventListener('submit', function (event) {
+ event.preventDefault()
+ submit()
+ });
+ addOptions();
+ var numberOfStudents = 0;
+
+ function submit() {
+ var studentList = document.getElementById('studentList').files[0]
+ var reader = new FileReader()
+
+ reader.onload = function (file) {
+ var data = new Uint8Array(file.target.result)
+ var workbook = XLSX.read(data, { type: 'array' })
+ var sheet_name = workbook.SheetNames[0]
+ var sheet = workbook.Sheets[sheet_name]
+ jsonData = XLSX.utils.sheet_to_json(sheet, { header: 1 })
+ var studentNames = []
+ for (var i = 1; i &lt; jsonData.length; i++) {
+ studentNames.push(jsonData[i][4].split(" ")[0])
+ }
+ dataProcess(studentNames)
+ }
+
+ reader.readAsArrayBuffer(studentList);
+ }
+
+ function dataProcess(studentNames) {
+ numberOfStudents = studentNames.length
+ var sampleNames = sample(studentNames, studentNames.length)
+ var classroom = getClassroom();
+
+ var result;
+ var method = document.getElementById('method').value;
+ switch (method) {
+ case 'method1':
+ result = method1(sampleNames, classroom)
+ break;
+ case 'method2':
+ result = method1(sampleNames, classroom)
+ break;
+ default:
+ break;
+ }
+
+
+ console.log(result)
+
+ createTable(result)
+
+ var printBtn = document.getElementById('printBtn');
+ printBtn.style.display = '';
+ }
+
+ function createTable(tableData) {
+ var table = document.getElementById('table1');
+ var tableBody = document.createElement('tbody');
+
+ tableData.forEach(function (rowData, rIndex) {
+ var row = document.createElement('tr');
+
+ rowData.forEach(function (cellData, cIndex) {
+ var cell = document.createElement('td');
+ if (cellData === "AA")
+ cell.classList.add('aisle');
+ if (rIndex == 0 || cIndex == 0)
+ cell.classList.add('index');
+ cell.appendChild(document.createTextNode(cellData));
+ row.appendChild(cell);
+ });
+
+ tableBody.appendChild(row);
+ });
+
+ table.replaceChildren(tableBody);
+ }
+
+ 
+
+&lt;/script></description></item><item><title>關於我</title><link>https://example.com/tw/about/</link><pubDate>Thu, 28 Feb 2019 00:00:00 +0000</pubDate><guid>https://example.com/tw/about/</guid><description>&lt;p>碩士畢業於台大經研所, 主要研究實證總體經濟學, 興趣是羽球, 偶爾寫程式做小工具以自娛, 很高興認識你！&lt;/p>
+&lt;h1 id="簡歷">
+ 簡歷
+ &lt;a class="heading-link" href="#%e7%b0%a1%e6%ad%b7">
+ &lt;i class="fa fa-link" aria-hidden="true" title="Link to heading">&lt;/i>
+ &lt;span class="sr-only">Link to heading&lt;/span>
+ &lt;/a>
+&lt;/h1>
+&lt;h2 id="工作經歷">
+ 工作經歷
+ &lt;a class="heading-link" href="#%e5%b7%a5%e4%bd%9c%e7%b6%93%e6%ad%b7">
+ &lt;i class="fa fa-link" aria-hidden="true" title="Link to heading">&lt;/i>
+ &lt;span class="sr-only">Link to heading&lt;/span>
+ &lt;/a>
+&lt;/h2>
+&lt;ul>
+&lt;li>
+&lt;p>教學助理&lt;br>
+我曾在台大經濟系擔任多門計量與總體經濟學相關課程的教學助理, 工作內容包含上台講授實習課, 處理作業, 期考以及其他課程相關事宜, 想知道任何更進一步的消息, 歡迎隨時與我聯繫。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>研究助理&lt;br>
+我曾擔任多位老師的研究助理, 工作內容包含程式撰寫, 資料蒐集以及其他行政事務。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>家教 (科目見底下連結)&lt;br>
+我利用部分時間接家教工作, 教過的學生從高中到博士班都有, 處理過的問題五花八門, 如果有任何需求, 歡迎隨時與我聯繫。&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a href="https://example.com/workList/workListCh.pdf" >(看更多)&lt;/a>&lt;/p>
+&lt;h2 id="學歷">
+ 學歷
+ &lt;a class="heading-link" href="#%e5%ad%b8%e6%ad%b7">
+ &lt;i class="fa fa-link" aria-hidden="true" title="Link to heading">&lt;/i>
+ &lt;span class="sr-only">Link to heading&lt;/span>
+ &lt;/a>
+&lt;/h2>
+&lt;ul>
+&lt;li>國立台灣大學 經濟學系研究所&lt;br>
+論文題目: 油價泡沫預測&lt;br>
+指導教授: 陳旭昇 博士&lt;/li>
+&lt;li>國立中山大學 應用數學系 [金融工程學程]&lt;/li>
+&lt;/ul>
+&lt;h2 id="技能">
+ 技能
+ &lt;a class="heading-link" href="#%e6%8a%80%e8%83%bd">
+ &lt;i class="fa fa-link" aria-hidden="true" title="Link to heading">&lt;/i>
+ &lt;span class="sr-only">Link to heading&lt;/span>
+ &lt;/a>
+&lt;/h2>
+&lt;ul>
+&lt;li>學科: 統計學, 計量經濟學, 總體經濟學&lt;/li>
+&lt;li>程式: R, Python, Stata, EViews, LaTeX&lt;/li>
+&lt;li>其他: 羽球&lt;/li>
+&lt;/ul></description></item><item><title>聯絡我</title><link>https://example.com/tw/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://example.com/tw/contact/</guid><description>&lt;p>Mail: &lt;a href="mailto:workchung1995@gmail.com" >workchung1995@gmail.com&lt;/a>&lt;/p></description></item></channel></rss>
