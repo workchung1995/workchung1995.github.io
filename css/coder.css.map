@@ -1,7 +1,7 @@
 {
 	"version": 3,
 	"file": "coder.css",
-	"sourceRoot": "G:/我的雲端硬碟/workchung1995.github.io",
+	"sourceRoot": "C:/Users/tonyy/OneDrive/Desktop/workchung1995.github.io",
 	"sources": [
 		"assets/scss/coder.scss",
 		"assets/scss/css/normalize.css",
